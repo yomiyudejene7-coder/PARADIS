@@ -383,9 +383,7 @@ def start_telegram():
                 if msg:
                     try:
                         process_message(msg)
-                    except Exception as e:
-                        print("Telegram message error:", repr(e))
-
+                        
                          except Exception as e:
             print("Telegram connection error:", repr(e))
             if hasattr(e, "read"):
