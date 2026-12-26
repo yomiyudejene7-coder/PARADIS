@@ -380,15 +380,14 @@ def start_telegram():
                 offset = update["update_id"] + 1
                 msg = update.get("message") or update.get("channel_post")
 
-                if msg:
-                    try:
-                        process_message(msg)
-                        
-                         except Exception as e:
+                            if msg:
+                try:
+                    process_message(msg)
+                except Exception as e:
+                    print("Telegram message error:", repr(e))
+
+        except Exception as e:
             print("Telegram connection error:", repr(e))
-            if hasattr(e, "read"):
-                print("Telegram details:",
-                      e.read().decode("utf-8", errors="replace"))
             time.sleep(5)
 
 
