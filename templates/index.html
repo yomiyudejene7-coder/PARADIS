@@ -13,7 +13,13 @@
 .quiz-result{padding:20px;margin:18px 0;border-radius:14px;text-align:center}.quiz-result .score{font-size:2rem;font-weight:800}
 .difficulty{font-size:.8rem;opacity:.7}.review-item{padding:12px;margin:8px 0;border-radius:10px;background:rgba(120,146,181,.1)}
 </style></head><body>
-<header><div class="brand">✦ PARADIS</div><div class="sub">GRADE 11 LEARNING LIBRARY</div></header>
+<header>
+  <div class="brand">✦ PARADIS</div>
+  <div class="sub">GRADE 11 LEARNING LIBRARY</div>
+  <a href="/logout" style="color:white;text-decoration:none;background:#d9534f;padding:10px 15px;border-radius:8px;display:inline-block;margin-top:10px;">
+    Logout
+  </a>
+</header>
 <main><section class="hero"><div><p class="eyebrow">LEARN • PRACTICE • GROW</p><h1>Your learning,<br><span>in one place.</span></h1><p class="muted">Grade 11 notes and quizzes, organized for you.</p></div></section>
 <nav class="tabs"><button class="tab active" data-view="notes">Notes</button><button class="tab" data-view="quizzes">Quizzes</button></nav>
 <div class="subjects" id="subjects">{% for s in subjects %}<button class="subject" data-subject="{{s}}"><span>{{ {'Biology':'🧬','Chemistry':'⚗️','Physics':'⚛️','Mathematics':'➗','English':'📖'}[s] }}</span>{{s}}</button>{% endfor %}</div>
