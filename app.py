@@ -387,7 +387,8 @@ def start_telegram():
                         print("Telegram message error:", repr(e))
 
         except Exception as e:
-            print("Telegram connection error:", repr(e))
+            print("Telegram connection error:", e)
+print("Telegram details:", e.read().decode("utf-8"))
             time.sleep(5)
 
 
