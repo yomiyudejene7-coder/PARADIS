@@ -60,6 +60,36 @@ def init_db():
                         (subject,item["question"],opts[0],opts[1],opts[2],opts[3],
                          item["answer"],item["explanation"],item["difficulty"]))
 
+def read_document(file_path):
+    text = ""
+
+    try:
+        if file_path.lower().endswith(".pdf"):
+            reader = PdfReader(file_path)
+            for page in reader.pages:
+                text += (page.extract_text() or "") + "\n"
+
+        elif file_path.lower().endswith(".docx"):
+            doc = Document(file_path)
+            for paragraph in doc.paragraphs:
+                text += paragraph.text + "\n"
+
+            for table in doc.tables:
+                for row in table.rows:
+                    text += " ".join(cell.text for cell in row.cells) + "\n"
+
+        elif file_path.lower().endswith(".pptx"):
+            presentation = Presentation(file_path)
+            for slide in presentation.slides:
+                for shape in slide.shapes:
+                    if shape.has_text_frame:
+                        text += shape.text + "\n"
+
+        return text
+
+    except Exception as e:
+        print("DOCUMENT READING ERROR:", e)
+        return ""
 def detect_subject(text):
     t = (text or "").lower()
     terms = {
