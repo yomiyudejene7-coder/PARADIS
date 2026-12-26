@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/static/style.css"><title>PARADIS Admin</title></head>
+<body><header><div class="brand">✦ PARADIS ADMIN</div><div class="sub">ADD LEARNING MATERIAL</div></header><main>
+<div class="panel"><h1>Upload material</h1><p class="muted">Add a note or file to the Grade 11 library.</p>
+<label>Admin key<input id="key" type="password" placeholder="Your ADMIN_KEY"></label>
+<label>Title<input id="title" placeholder="e.g. Enzymes and their functions"></label>
+<label>Subject<select id="subject"><option value="">Auto-detect</option>{% for s in subjects %}<option>{{s}}</option>{% endfor %}</select></label>
+<label>Text / description<textarea id="text" rows="4" placeholder="Paste note text or description"></textarea></label>
+<label>File (PDF, image, document)<input id="file" type="file"></label>
+<button id="send" class="primary">Publish to PARADIS</button><p id="status" class="muted"></p>
+</div><p><a href="/">← Back to learning library</a></p></main><script>
+document.getElementById('send').onclick=async()=>{const status=document.getElementById('status');const f=document.getElementById('file').files[0];if(!f){status.textContent='Please choose a file.';return;}
+const data=new FormData();data.append('file',f);data.append('title',document.getElementById('title').value);data.append('subject',document.getElementById('subject').value);data.append('text',document.getElementById('text').value);
+status.textContent='Uploading…';try{const r=await fetch('/api/upload',{method:'POST',headers:{'X-Admin-Key':document.getElementById('key').value},body:data});const j=await r.json();status.textContent=j.ok?'Published under '+j.subject:(j.error||'Upload failed');}catch(e){status.textContent='Connection error.';}}
+</script></body></html>
