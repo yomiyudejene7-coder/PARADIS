@@ -329,7 +329,19 @@ def start_telegram():
                 )
                 (UPLOAD_DIR / file_name).write_bytes(content)
                 original_name = "telegram_photo.jpg"
+        # Read uploaded document contents
+        document_text = ""
 
+        if file_name:
+            document_path = str(UPLOAD_DIR / file_name)
+            document_text = read_document(document_path)
+
+        # Detect subject using document contents
+        combined_text = message_text + " " + original_name + " " + document_text
+        subject = detect_subject(combined_text)
+
+        if document_text:
+            message_text += "\n\nDOCUMENT CONTENT:\n" + document_text
         if message_text.strip() or file_name:
             mid = add_material(
                 title, subject, message_text,
