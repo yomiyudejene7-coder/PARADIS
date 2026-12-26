@@ -1,0 +1,1812 @@
+{
+  "Biology": [
+    {
+      "question": "Basic unit of life?",
+      "choices": [
+        "Cell",
+        "Tissue",
+        "Organ",
+        "Organism"
+      ],
+      "answer": "A",
+      "explanation": "The cell is the smallest unit that performs life processes.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Which organelle is the main site of aerobic respiration?",
+      "choices": [
+        "Ribosome",
+        "Mitochondrion",
+        "Golgi body",
+        "Chloroplast"
+      ],
+      "answer": "B",
+      "explanation": "Mitochondria release energy from food during aerobic respiration.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Which molecule stores hereditary information in most organisms?",
+      "choices": [
+        "Protein",
+        "DNA",
+        "Glucose",
+        "Lipid"
+      ],
+      "answer": "B",
+      "explanation": "DNA stores genetic information.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Which process makes glucose in green plants?",
+      "choices": [
+        "Respiration",
+        "Photosynthesis",
+        "Transpiration",
+        "Digestion"
+      ],
+      "answer": "B",
+      "explanation": "Photosynthesis uses light energy to make sugars.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Which blood cells transport most oxygen?",
+      "choices": [
+        "White cells",
+        "Platelets",
+        "Red cells",
+        "Lymphocytes"
+      ],
+      "answer": "C",
+      "explanation": "Red blood cells contain oxygen-carrying haemoglobin.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "What is an enzyme?",
+      "choices": [
+        "A biological catalyst",
+        "A vitamin",
+        "A hormone only",
+        "A mineral"
+      ],
+      "answer": "A",
+      "explanation": "Enzymes speed up reactions without being used up.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Which plant structure absorbs much of the water?",
+      "choices": [
+        "Flower",
+        "Root hairs",
+        "Fruit",
+        "Petal"
+      ],
+      "answer": "B",
+      "explanation": "Root hairs provide a large surface area for absorption.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Which gas is released in photosynthesis?",
+      "choices": [
+        "Carbon dioxide",
+        "Nitrogen",
+        "Oxygen",
+        "Hydrogen"
+      ],
+      "answer": "C",
+      "explanation": "Oxygen is released during the light reactions.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Which division makes two genetically similar daughter cells?",
+      "choices": [
+        "Meiosis",
+        "Mitosis",
+        "Fertilization",
+        "Mutation"
+      ],
+      "answer": "B",
+      "explanation": "Mitosis usually produces two genetically similar cells.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "What is the function of the cell membrane?",
+      "choices": [
+        "Store starch",
+        "Control entry and exit",
+        "Make ribosomes",
+        "Carry oxygen"
+      ],
+      "answer": "B",
+      "explanation": "The membrane is selectively permeable.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "A plant cell in a concentrated salt solution loses water by:",
+      "choices": [
+        "Diffusion of salts",
+        "Osmosis",
+        "Active transport",
+        "Photosynthesis"
+      ],
+      "answer": "B",
+      "explanation": "Osmosis is the net movement of water across a selectively permeable membrane.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "High temperature can stop an enzyme working because:",
+      "choices": [
+        "It becomes DNA",
+        "Its active site changes shape",
+        "It gains chromosomes",
+        "It becomes water"
+      ],
+      "answer": "B",
+      "explanation": "High heat can denature an enzyme.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Which relationship benefits both species?",
+      "choices": [
+        "Parasitism",
+        "Predation",
+        "Mutualism",
+        "Competition"
+      ],
+      "answer": "C",
+      "explanation": "Both organisms benefit in mutualism.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "What do decomposers do in ecosystems?",
+      "choices": [
+        "Recycle nutrients",
+        "Make sunlight",
+        "Stop energy flow",
+        "Remove all oxygen"
+      ],
+      "answer": "A",
+      "explanation": "Decomposers break down dead matter and return nutrients.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "What is an organism's genotype?",
+      "choices": [
+        "Its appearance",
+        "Its allele combination",
+        "Its habitat",
+        "Its age"
+      ],
+      "answer": "B",
+      "explanation": "Genotype is the genetic makeup of an organism.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "If T is dominant for tallness, what phenotype is Tt?",
+      "choices": [
+        "Short",
+        "Tall",
+        "Neither",
+        "Both equally"
+      ],
+      "answer": "B",
+      "explanation": "One dominant T allele gives the tall phenotype.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Which vessels carry blood away from the heart?",
+      "choices": [
+        "Veins",
+        "Arteries",
+        "Capillaries",
+        "Venules"
+      ],
+      "answer": "B",
+      "explanation": "Arteries carry blood away from the heart.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "What is a limiting factor in photosynthesis?",
+      "choices": [
+        "A factor restricting its rate",
+        "A product of digestion",
+        "A type of cell",
+        "A plant disease only"
+      ],
+      "answer": "A",
+      "explanation": "A limiting factor restricts the rate when other conditions are sufficient.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "A heterozygous genotype is:",
+      "choices": [
+        "AA",
+        "aa",
+        "Aa",
+        "AAA"
+      ],
+      "answer": "C",
+      "explanation": "Heterozygous means two different alleles.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Which process makes gametes with half the chromosome number?",
+      "choices": [
+        "Mitosis",
+        "Meiosis",
+        "Budding",
+        "Binary fission"
+      ],
+      "answer": "B",
+      "explanation": "Meiosis reduces chromosome number by half.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "In Aa × Aa, what fraction of offspring is expected to be aa?",
+      "choices": [
+        "0",
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "answer": "B",
+      "explanation": "The possible genotypes are AA, Aa, Aa and aa.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Why is a control group useful?",
+      "choices": [
+        "It guarantees results",
+        "It provides comparison",
+        "It changes genes",
+        "It removes all variables"
+      ],
+      "answer": "B",
+      "explanation": "A control provides a baseline for comparison.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Negative feedback in homeostasis:",
+      "choices": [
+        "Amplifies every change",
+        "Reverses a deviation from a set point",
+        "Stops regulation",
+        "Only controls plants"
+      ],
+      "answer": "B",
+      "explanation": "Negative feedback counteracts a change to maintain stability.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "If producers store 20,000 kJ and 10% transfers upward, how much reaches primary consumers?",
+      "choices": [
+        "200 kJ",
+        "2,000 kJ",
+        "10,000 kJ",
+        "18,000 kJ"
+      ],
+      "answer": "B",
+      "explanation": "Ten percent of 20,000 kJ is 2,000 kJ.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "A competitive inhibitor usually:",
+      "choices": [
+        "Occupies the active site",
+        "Destroys DNA",
+        "Raises enzyme amount",
+        "Creates more substrate"
+      ],
+      "answer": "A",
+      "explanation": "It competes with the substrate for the active site.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Natural selection means:",
+      "choices": [
+        "Individuals choose to evolve",
+        "Heritable helpful traits may become more common",
+        "All mutations help",
+        "All organisms survive equally"
+      ],
+      "answer": "B",
+      "explanation": "Differential reproductive success changes trait frequencies over generations.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "DNA template TAC produces which mRNA sequence?",
+      "choices": [
+        "AUG",
+        "TAC",
+        "ATG",
+        "UAC"
+      ],
+      "answer": "A",
+      "explanation": "RNA pairing gives A-U, T-A and C-G, producing AUG.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Low genetic variation can make a population vulnerable because:",
+      "choices": [
+        "There are fewer alternative inherited traits",
+        "All individuals become identical in age",
+        "It prevents cell division",
+        "It guarantees adaptation"
+      ],
+      "answer": "A",
+      "explanation": "Less variation can mean fewer traits suited to new conditions.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Which organelle modifies and packages many proteins?",
+      "choices": [
+        "Golgi apparatus",
+        "Nucleus",
+        "Ribosome",
+        "Vacuole"
+      ],
+      "answer": "A",
+      "explanation": "The Golgi apparatus modifies, sorts and packages proteins.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Which level includes different tissues working together?",
+      "choices": [
+        "Organelle",
+        "Cell",
+        "Organ",
+        "Molecule"
+      ],
+      "answer": "C",
+      "explanation": "An organ consists of different tissues working together.",
+      "difficulty": "Easy"
+    }
+  ],
+  "Chemistry": [
+    {
+      "question": "Chemical symbol for sodium?",
+      "choices": [
+        "S",
+        "So",
+        "Na",
+        "N"
+      ],
+      "answer": "C",
+      "explanation": "Na is the chemical symbol for sodium.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "pH of a neutral solution at 25°C?",
+      "choices": [
+        "2",
+        "7",
+        "10",
+        "14"
+      ],
+      "answer": "B",
+      "explanation": "A neutral solution has pH 7 at 25°C.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Which subatomic particle is negatively charged?",
+      "choices": [
+        "Proton",
+        "Neutron",
+        "Electron",
+        "Nucleus"
+      ],
+      "answer": "C",
+      "explanation": "Electrons carry negative charge.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "How many covalent bonds does oxygen usually form in water?",
+      "choices": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": "B",
+      "explanation": "Oxygen forms two O-H covalent bonds in water.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Which is an element?",
+      "choices": [
+        "Water",
+        "Sodium chloride",
+        "Oxygen",
+        "Carbon dioxide"
+      ],
+      "answer": "C",
+      "explanation": "Oxygen contains only one type of atom.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Formula of calcium carbonate?",
+      "choices": [
+        "CaCO3",
+        "CaCl2",
+        "CaO",
+        "CaSO4"
+      ],
+      "answer": "A",
+      "explanation": "Calcium carbonate contains calcium and carbonate ions.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Which bond involves electron transfer?",
+      "choices": [
+        "Covalent",
+        "Ionic",
+        "Metallic",
+        "Hydrogen"
+      ],
+      "answer": "B",
+      "explanation": "Ionic bonding involves attraction between oppositely charged ions.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Relative charge of a proton?",
+      "choices": [
+        "-1",
+        "0",
+        "+1",
+        "+2"
+      ],
+      "answer": "C",
+      "explanation": "A proton has relative charge +1.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Which gas turns limewater milky?",
+      "choices": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Hydrogen",
+        "Helium"
+      ],
+      "answer": "B",
+      "explanation": "Carbon dioxide forms insoluble calcium carbonate in limewater.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "A reaction that releases heat is:",
+      "choices": [
+        "Endothermic",
+        "Exothermic",
+        "Electrolytic",
+        "Photochemical only"
+      ],
+      "answer": "B",
+      "explanation": "Exothermic reactions transfer heat to surroundings.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "How many moles are in 18 g water (molar mass 18 g/mol)?",
+      "choices": [
+        "0.5",
+        "1",
+        "2",
+        "18"
+      ],
+      "answer": "B",
+      "explanation": "Moles = mass divided by molar mass = 18/18 = 1.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Which change usually increases reaction rate?",
+      "choices": [
+        "Lower temperature",
+        "Lower concentration",
+        "Higher temperature",
+        "Remove reactants"
+      ],
+      "answer": "C",
+      "explanation": "Higher temperature increases kinetic energy and effective collisions.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Common oxidation number of oxygen?",
+      "choices": [
+        "+1",
+        "-1",
+        "-2",
+        "+2"
+      ],
+      "answer": "C",
+      "explanation": "Oxygen is usually -2 in compounds.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Which solution is most acidic?",
+      "choices": [
+        "pH 2",
+        "pH 5",
+        "pH 7",
+        "pH 9"
+      ],
+      "answer": "A",
+      "explanation": "Lower pH means greater hydrogen-ion concentration.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "A catalyst works mainly by:",
+      "choices": [
+        "Increasing activation energy",
+        "Lowering activation energy",
+        "Changing equilibrium constant",
+        "Being consumed"
+      ],
+      "answer": "B",
+      "explanation": "A catalyst offers an alternative pathway with lower activation energy.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Molecular shape of methane, CH4?",
+      "choices": [
+        "Linear",
+        "Trigonal planar",
+        "Tetrahedral",
+        "Bent"
+      ],
+      "answer": "C",
+      "explanation": "Four bonding pairs arrange tetrahedrally.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Electron-pair geometry around nitrogen in NH3?",
+      "choices": [
+        "Linear",
+        "Trigonal planar",
+        "Tetrahedral",
+        "Octahedral"
+      ],
+      "answer": "C",
+      "explanation": "Three bonds and one lone pair give tetrahedral electron-pair geometry.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Which compound is mainly covalent?",
+      "choices": [
+        "NaCl",
+        "MgO",
+        "CH4",
+        "CaF2"
+      ],
+      "answer": "C",
+      "explanation": "Methane forms by sharing electrons between non-metals.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Empirical formula of C6H12O6?",
+      "choices": [
+        "C6H12O6",
+        "CH2O",
+        "C2H4O2",
+        "CHO"
+      ],
+      "answer": "B",
+      "explanation": "Divide all subscripts by six to obtain CH2O.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "At dynamic equilibrium, forward and reverse rates are:",
+      "choices": [
+        "Zero",
+        "Equal",
+        "Always rising",
+        "Unrelated"
+      ],
+      "answer": "B",
+      "explanation": "The rates are equal while reactions continue.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Number of entities in one mole?",
+      "choices": [
+        "3.00×10^8",
+        "6.02×10^23",
+        "9.81",
+        "1.60×10^-19"
+      ],
+      "answer": "B",
+      "explanation": "Avogadro's constant is approximately 6.02×10^23 mol^-1.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Increasing pressure in N2 + 3H2 ⇌ 2NH3 generally:",
+      "choices": [
+        "Reduces ammonia yield",
+        "Increases ammonia yield",
+        "Has no effect",
+        "Stops reaction"
+      ],
+      "answer": "B",
+      "explanation": "Higher pressure favors the side with fewer gas molecules.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Oxidation state of sulfur in H2SO4?",
+      "choices": [
+        "-2",
+        "+2",
+        "+4",
+        "+6"
+      ],
+      "answer": "D",
+      "explanation": "2(+1) + S + 4(-2) = 0, so S = +6.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "In Zn + Cu2+ → Zn2+ + Cu, the reducing agent is:",
+      "choices": [
+        "Zn",
+        "Cu2+",
+        "Zn2+",
+        "Cu"
+      ],
+      "answer": "A",
+      "explanation": "Zinc loses electrons and is oxidized, so it is the reducing agent.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "0.50 mol solute in 2.0 L gives concentration:",
+      "choices": [
+        "0.25 M",
+        "1.0 M",
+        "2.5 M",
+        "4.0 M"
+      ],
+      "answer": "A",
+      "explanation": "Concentration = 0.50/2.0 = 0.25 mol/L.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Important intermolecular force between water molecules?",
+      "choices": [
+        "Ionic bond",
+        "Hydrogen bond",
+        "Metallic bond",
+        "Covalent network"
+      ],
+      "answer": "B",
+      "explanation": "Water molecules form hydrogen bonds due to polar O-H bonds.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Approximate pH of 0.001 M HCl?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "11"
+      ],
+      "answer": "C",
+      "explanation": "Strong HCl gives [H+] about 10^-3 M, so pH is 3.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Which change increases collision frequency per unit volume?",
+      "choices": [
+        "Dilution",
+        "Increasing concentration",
+        "Reducing surface area",
+        "Cooling"
+      ],
+      "answer": "B",
+      "explanation": "Higher concentration places more particles in a given volume.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Bond order of O2 in molecular orbital theory?",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": "C",
+      "explanation": "Oxygen molecule has bond order 2.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "A buffer resists pH change because it contains:",
+      "choices": [
+        "Pure water only",
+        "A weak acid/base and conjugate partner",
+        "No ions",
+        "Only strong acid"
+      ],
+      "answer": "B",
+      "explanation": "The conjugate pair reacts with added acid or base.",
+      "difficulty": "Hard"
+    }
+  ],
+  "Physics": [
+    {
+      "question": "SI unit of force?",
+      "choices": [
+        "Joule",
+        "Watt",
+        "Newton",
+        "Pascal"
+      ],
+      "answer": "C",
+      "explanation": "Force is measured in newtons (N).",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Which quantity is scalar?",
+      "choices": [
+        "Displacement",
+        "Velocity",
+        "Acceleration",
+        "Mass"
+      ],
+      "answer": "D",
+      "explanation": "Mass has magnitude but no direction.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "SI unit of electric current?",
+      "choices": [
+        "Volt",
+        "Ampere",
+        "Ohm",
+        "Coulomb"
+      ],
+      "answer": "B",
+      "explanation": "Current is measured in amperes.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Which instrument measures temperature?",
+      "choices": [
+        "Barometer",
+        "Thermometer",
+        "Ammeter",
+        "Voltmeter"
+      ],
+      "answer": "B",
+      "explanation": "A thermometer measures temperature.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Approximate gravitational acceleration near Earth's surface?",
+      "choices": [
+        "1.6",
+        "9.8",
+        "30",
+        "100 m/s²"
+      ],
+      "answer": "B",
+      "explanation": "The value is about 9.8 m/s².",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Energy possessed by a moving object?",
+      "choices": [
+        "Chemical",
+        "Kinetic",
+        "Nuclear",
+        "Elastic only"
+      ],
+      "answer": "B",
+      "explanation": "Kinetic energy is energy of motion.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "SI unit of power?",
+      "choices": [
+        "Joule",
+        "Newton",
+        "Watt",
+        "Pascal"
+      ],
+      "answer": "C",
+      "explanation": "Power is measured in watts.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Sound cannot travel through:",
+      "choices": [
+        "Air",
+        "Water",
+        "Steel",
+        "Vacuum"
+      ],
+      "answer": "D",
+      "explanation": "Sound needs a material medium.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "If voltage stays fixed and resistance rises, current:",
+      "choices": [
+        "Rises",
+        "Falls",
+        "Becomes infinite",
+        "Always stays fixed"
+      ],
+      "answer": "B",
+      "explanation": "Ohm's law gives I = V/R.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Newton's first law describes:",
+      "choices": [
+        "Inertia",
+        "Action-reaction only",
+        "Heating",
+        "Conservation of charge"
+      ],
+      "answer": "A",
+      "explanation": "An object maintains its state unless acted on by a resultant force.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "A car travels 120 m in 6 s. Average speed?",
+      "choices": [
+        "10 m/s",
+        "20 m/s",
+        "30 m/s",
+        "720 m/s"
+      ],
+      "answer": "B",
+      "explanation": "Speed = distance/time = 120/6 = 20 m/s.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "A 4 kg object accelerates at 3 m/s². Resultant force?",
+      "choices": [
+        "7 N",
+        "12 N",
+        "1.3 N",
+        "24 N"
+      ],
+      "answer": "B",
+      "explanation": "F = ma = 4 × 3 = 12 N.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Momentum of 2 kg moving at 5 m/s?",
+      "choices": [
+        "2.5",
+        "7",
+        "10",
+        "25 kg m/s"
+      ],
+      "answer": "C",
+      "explanation": "Momentum = mv = 2 × 5 = 10 kg m/s.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "10 N moves an object 3 m in the force direction. Work?",
+      "choices": [
+        "3 J",
+        "10 J",
+        "13 J",
+        "30 J"
+      ],
+      "answer": "D",
+      "explanation": "Work = force × displacement = 30 J.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Weight of 5 kg where g = 10 m/s²?",
+      "choices": [
+        "0.5 N",
+        "5 N",
+        "50 N",
+        "500 N"
+      ],
+      "answer": "C",
+      "explanation": "Weight = mg = 5 × 10 = 50 N.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Centripetal acceleration points:",
+      "choices": [
+        "Tangentially",
+        "Away from centre",
+        "Towards centre",
+        "Always upward"
+      ],
+      "answer": "C",
+      "explanation": "It is directed radially inward toward the circle's centre.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "2 Ω and 4 Ω resistors in series have total resistance:",
+      "choices": [
+        "2 Ω",
+        "4 Ω",
+        "6 Ω",
+        "8 Ω"
+      ],
+      "answer": "C",
+      "explanation": "Series resistances add to 6 Ω.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Wave frequency 5 Hz and wavelength 2 m. Speed?",
+      "choices": [
+        "2.5",
+        "7",
+        "10",
+        "20 m/s"
+      ],
+      "answer": "C",
+      "explanation": "Wave speed = frequency × wavelength = 10 m/s.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Main function of a fuse?",
+      "choices": [
+        "Raise voltage",
+        "Protect against excessive current",
+        "Store charge",
+        "Measure resistance"
+      ],
+      "answer": "B",
+      "explanation": "A fuse breaks the circuit if current is too high.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "A 60 W lamp runs for 10 s. Energy transferred?",
+      "choices": [
+        "6 J",
+        "60 J",
+        "600 J",
+        "6000 J"
+      ],
+      "answer": "C",
+      "explanation": "Energy = power × time = 600 J.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "A 0.20 kg ball changes velocity from 4 to -2 m/s. Magnitude of momentum change?",
+      "choices": [
+        "0.4",
+        "0.8",
+        "1.2",
+        "2.0 kg m/s"
+      ],
+      "answer": "C",
+      "explanation": "Magnitude = m × |change in velocity| = 0.20 × 6 = 1.2.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "A projectile is launched horizontally. Ignoring air resistance, horizontal acceleration is:",
+      "choices": [
+        "g",
+        "Zero",
+        "Increasing",
+        "Equal to vertical velocity"
+      ],
+      "answer": "B",
+      "explanation": "Gravity acts vertically, so horizontal acceleration is zero.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "3 Ω and 6 Ω resistors in parallel have equivalent resistance:",
+      "choices": [
+        "2 Ω",
+        "3 Ω",
+        "4.5 Ω",
+        "9 Ω"
+      ],
+      "answer": "A",
+      "explanation": "1/R = 1/3 + 1/6 = 1/2, so R = 2 Ω.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "A 2 kg object is lifted 5 m; g=9.8. Gain in GPE?",
+      "choices": [
+        "9.8 J",
+        "49 J",
+        "98 J",
+        "196 J"
+      ],
+      "answer": "C",
+      "explanation": "mgh = 2 × 9.8 × 5 = 98 J.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "A wave travels at 300 m/s with frequency 150 Hz. Wavelength?",
+      "choices": [
+        "0.5 m",
+        "2 m",
+        "150 m",
+        "45000 m"
+      ],
+      "answer": "B",
+      "explanation": "Wavelength = speed/frequency = 2 m.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "12 V across a 4 Ω resistor gives current:",
+      "choices": [
+        "0.33 A",
+        "3 A",
+        "8 A",
+        "48 A"
+      ],
+      "answer": "B",
+      "explanation": "I = V/R = 12/4 = 3 A.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "In uniform circular motion, which is true?",
+      "choices": [
+        "Velocity is constant",
+        "Acceleration is zero",
+        "Velocity direction changes",
+        "No resultant force acts"
+      ],
+      "answer": "C",
+      "explanation": "Velocity changes because its direction changes.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "A machine receives 500 J and gives 350 J useful output. Efficiency?",
+      "choices": [
+        "30%",
+        "50%",
+        "70%",
+        "85%"
+      ],
+      "answer": "C",
+      "explanation": "Efficiency = 350/500 × 100 = 70%.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "If distance between two masses doubles, gravitational force becomes:",
+      "choices": [
+        "Double",
+        "Half",
+        "One quarter",
+        "Four times"
+      ],
+      "answer": "C",
+      "explanation": "Gravitational force follows an inverse-square law.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "A 0.5 kg object moves at 6 m/s. Kinetic energy?",
+      "choices": [
+        "3 J",
+        "6 J",
+        "9 J",
+        "18 J"
+      ],
+      "answer": "C",
+      "explanation": "KE = 1/2 × 0.5 × 6² = 9 J.",
+      "difficulty": "Hard"
+    }
+  ],
+  "Mathematics": [
+    {
+      "question": "Solve 2x + 6 = 14.",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": "C",
+      "explanation": "2x = 8, so x = 4.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Evaluate 3² + 4.",
+      "choices": [
+        "10",
+        "13",
+        "16",
+        "49"
+      ],
+      "answer": "B",
+      "explanation": "3 squared plus 4 equals 13.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Slope of y = 5x - 2?",
+      "choices": [
+        "-2",
+        "2",
+        "5",
+        "-5"
+      ],
+      "answer": "C",
+      "explanation": "In y = mx + c, slope m is 5.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Simplify 6a + 2a.",
+      "choices": [
+        "8",
+        "8a",
+        "12a",
+        "8a²"
+      ],
+      "answer": "B",
+      "explanation": "Combine like terms to get 8a.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Mean of 2, 4, 6, 8?",
+      "choices": [
+        "4",
+        "5",
+        "6",
+        "20"
+      ],
+      "answer": "B",
+      "explanation": "The sum 20 divided by 4 is 5.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Factor x² - 9.",
+      "choices": [
+        "(x-3)(x+3)",
+        "(x-9)(x+1)",
+        "(x-3)²",
+        "(x+9)(x-1)"
+      ],
+      "answer": "A",
+      "explanation": "Difference of squares: x² - 3².",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Value of sin 30°?",
+      "choices": [
+        "0",
+        "1/2",
+        "√2/2",
+        "1"
+      ],
+      "answer": "B",
+      "explanation": "The exact value is one half.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Determinant of [[1,2],[3,4]]?",
+      "choices": [
+        "-2",
+        "2",
+        "10",
+        "-10"
+      ],
+      "answer": "A",
+      "explanation": "Determinant = 1×4 - 2×3 = -2.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Solve x/3 = 5.",
+      "choices": [
+        "8",
+        "10",
+        "15",
+        "20"
+      ],
+      "answer": "C",
+      "explanation": "Multiply both sides by 3.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Probability of head on a fair coin?",
+      "choices": [
+        "0",
+        "1/4",
+        "1/2",
+        "1"
+      ],
+      "answer": "C",
+      "explanation": "One favorable outcome out of two equally likely outcomes.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Roots of x² - 5x + 6 = 0?",
+      "choices": [
+        "1 and 6",
+        "2 and 3",
+        "-2 and -3",
+        "-1 and -6"
+      ],
+      "answer": "B",
+      "explanation": "Factor as (x-2)(x-3) = 0.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "If f(x)=2x²-1, find f(3).",
+      "choices": [
+        "5",
+        "11",
+        "17",
+        "19"
+      ],
+      "answer": "C",
+      "explanation": "2×9 - 1 = 17.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Line with slope 2 and y-intercept 3?",
+      "choices": [
+        "y=3x+2",
+        "y=2x+3",
+        "y=2x-3",
+        "y=-2x+3"
+      ],
+      "answer": "B",
+      "explanation": "Slope-intercept form is y=mx+c.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Simplify (x²-4)/(x-2), x≠2.",
+      "choices": [
+        "x-2",
+        "x+2",
+        "x²+2",
+        "x-4"
+      ],
+      "answer": "B",
+      "explanation": "Factor numerator as (x-2)(x+2), then cancel.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Interior angle sum of a hexagon?",
+      "choices": [
+        "360°",
+        "540°",
+        "720°",
+        "900°"
+      ],
+      "answer": "C",
+      "explanation": "(6-2)×180° = 720°.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Solve 3x - 4 > 8.",
+      "choices": [
+        "x>4",
+        "x<4",
+        "x>12",
+        "x<12"
+      ],
+      "answer": "A",
+      "explanation": "3x > 12, therefore x > 4.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Inverse of diagonal matrix [[1,0],[0,2]]?",
+      "choices": [
+        "[[1,0],[0,2]]",
+        "[[1,0],[0,1/2]]",
+        "[[0,1],[2,0]]",
+        "[[2,0],[0,1]]"
+      ],
+      "answer": "B",
+      "explanation": "Take reciprocals of the nonzero diagonal entries.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "If A and B are mutually exclusive, P(A∩B) is:",
+      "choices": [
+        "1",
+        "P(A)+P(B)",
+        "0",
+        "P(A)P(B)"
+      ],
+      "answer": "C",
+      "explanation": "Mutually exclusive events cannot occur together.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "10th term of 3, 7, 11, ...?",
+      "choices": [
+        "35",
+        "39",
+        "40",
+        "43"
+      ],
+      "answer": "B",
+      "explanation": "a10 = 3 + 9×4 = 39.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Solve x+y=7 and x-y=1.",
+      "choices": [
+        "x=3,y=4",
+        "x=4,y=3",
+        "x=5,y=2",
+        "x=2,y=5"
+      ],
+      "answer": "B",
+      "explanation": "Adding gives 2x=8, so x=4 and y=3.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Where is (x+1)/(x²-4) undefined?",
+      "choices": [
+        "x=1 only",
+        "x=±2",
+        "x=-1 only",
+        "Nowhere"
+      ],
+      "answer": "B",
+      "explanation": "The denominator is zero at x=2 and x=-2.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Differentiate y=3x³-2x²+5.",
+      "choices": [
+        "9x²-4x",
+        "3x²-2x",
+        "9x³-4x²",
+        "x²-4x"
+      ],
+      "answer": "A",
+      "explanation": "Power rule gives 9x² - 4x.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Integrate 4x³ dx.",
+      "choices": [
+        "x⁴+C",
+        "4x⁴+C",
+        "12x²+C",
+        "x³+C"
+      ],
+      "answer": "A",
+      "explanation": "The antiderivative is x⁴ + C.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "If a square matrix has determinant zero, it is:",
+      "choices": [
+        "Identity",
+        "Singular",
+        "Diagonal always",
+        "Orthogonal"
+      ],
+      "answer": "B",
+      "explanation": "A zero determinant means the matrix has no inverse.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Horizontal asymptote of (2x²+1)/(x²-3)?",
+      "choices": [
+        "y=0",
+        "y=1",
+        "y=2",
+        "x=2"
+      ],
+      "answer": "C",
+      "explanation": "For equal degrees, use the ratio of leading coefficients.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "A bag has 3 red and 2 blue balls. Two drawn without replacement; probability both red?",
+      "choices": [
+        "3/10",
+        "2/5",
+        "1/2",
+        "3/5"
+      ],
+      "answer": "A",
+      "explanation": "(3/5)×(2/4) = 3/10.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Geometric sequence first term 2, ratio 3. Fifth term?",
+      "choices": [
+        "54",
+        "81",
+        "162",
+        "243"
+      ],
+      "answer": "C",
+      "explanation": "a5 = 2×3⁴ = 162.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Solve log base 2 of x = 5.",
+      "choices": [
+        "10",
+        "16",
+        "25",
+        "32"
+      ],
+      "answer": "D",
+      "explanation": "x = 2⁵ = 32.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Dot product of (2,1) and (3,4)?",
+      "choices": [
+        "7",
+        "10",
+        "11",
+        "14"
+      ],
+      "answer": "B",
+      "explanation": "2×3 + 1×4 = 10.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Discriminant of ax²+bx+c=0?",
+      "choices": [
+        "b²-4ac",
+        "b²+4ac",
+        "a²-4bc",
+        "4ac-b"
+      ],
+      "answer": "A",
+      "explanation": "The discriminant is b² - 4ac.",
+      "difficulty": "Hard"
+    }
+  ],
+  "English": [
+    {
+      "question": "Which word is a conjunction?",
+      "choices": [
+        "Quickly",
+        "Although",
+        "Beautiful",
+        "Teacher"
+      ],
+      "answer": "B",
+      "explanation": "Although is a subordinating conjunction.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Plural of child?",
+      "choices": [
+        "Childs",
+        "Childes",
+        "Children",
+        "Childrens"
+      ],
+      "answer": "C",
+      "explanation": "The plural form is children.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Which sentence is past tense?",
+      "choices": [
+        "She walks.",
+        "She is walking.",
+        "She walked.",
+        "She will walk."
+      ],
+      "answer": "C",
+      "explanation": "Walked is the simple past form.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Choose the article: He is ___ honest student.",
+      "choices": [
+        "a",
+        "an",
+        "the only",
+        "no article"
+      ],
+      "answer": "B",
+      "explanation": "Honest begins with a vowel sound, so use an.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Which word is an adjective?",
+      "choices": [
+        "Happiness",
+        "Run",
+        "Careful",
+        "Slowly"
+      ],
+      "answer": "C",
+      "explanation": "Careful describes a noun.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Synonym of rapid?",
+      "choices": [
+        "Slow",
+        "Quick",
+        "Weak",
+        "Quiet"
+      ],
+      "answer": "B",
+      "explanation": "Rapid means fast or quick.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Which punctuation ends a direct question?",
+      "choices": [
+        "Comma",
+        "Full stop",
+        "Question mark",
+        "Colon"
+      ],
+      "answer": "C",
+      "explanation": "A direct question ends with a question mark.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "The boys ___ ready.",
+      "choices": [
+        "is",
+        "am",
+        "are",
+        "was"
+      ],
+      "answer": "C",
+      "explanation": "The plural subject boys takes are.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Which is a pronoun?",
+      "choices": [
+        "River",
+        "They",
+        "Bright",
+        "Sing"
+      ],
+      "answer": "B",
+      "explanation": "They is a personal pronoun.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Opposite of ancient?",
+      "choices": [
+        "Old",
+        "Historic",
+        "Modern",
+        "Early"
+      ],
+      "answer": "C",
+      "explanation": "Modern is an antonym of ancient.",
+      "difficulty": "Easy"
+    },
+    {
+      "question": "Choose the correct sentence.",
+      "choices": [
+        "She don't like tea.",
+        "She doesn't likes tea.",
+        "She doesn't like tea.",
+        "She not like tea."
+      ],
+      "answer": "C",
+      "explanation": "Doesn't is followed by the base verb like.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Passive voice of 'The teacher praised the student.'",
+      "choices": [
+        "The student praised the teacher.",
+        "The student was praised by the teacher.",
+        "The student is praising the teacher.",
+        "The teacher was praised by the student."
+      ],
+      "answer": "B",
+      "explanation": "Past simple passive uses was/were plus past participle.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Reported speech: He said, 'I am tired.'",
+      "choices": [
+        "He said I am tired.",
+        "He said that he was tired.",
+        "He says he tired.",
+        "He said he is tiring."
+      ],
+      "answer": "B",
+      "explanation": "Am commonly changes to was in reported speech.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Which has a defining relative clause?",
+      "choices": [
+        "My brother, who lives nearby, is a doctor.",
+        "The book that you gave me is useful.",
+        "It is raining, which is unusual.",
+        "She smiled, which pleased us."
+      ],
+      "answer": "B",
+      "explanation": "That you gave me identifies which book is meant.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "If I study, I ___ the test.",
+      "choices": [
+        "passed",
+        "would passed",
+        "will pass",
+        "had pass"
+      ],
+      "answer": "C",
+      "explanation": "First conditional: if + present, will + base verb.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Adverb in 'She spoke very softly'?",
+      "choices": [
+        "She",
+        "Spoke",
+        "Very",
+        "Softly"
+      ],
+      "answer": "D",
+      "explanation": "Softly tells how she spoke.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Choose correct punctuation.",
+      "choices": [
+        "However I was late.",
+        "However, I was late.",
+        "However; I was late,",
+        "However: I, was late."
+      ],
+      "answer": "B",
+      "explanation": "A comma commonly follows an introductory conjunctive adverb.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Meaning of 'once in a blue moon'?",
+      "choices": [
+        "Every day",
+        "Very rarely",
+        "At night",
+        "Very quickly"
+      ],
+      "answer": "B",
+      "explanation": "The idiom means very rarely.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Neither of the answers ___ correct.",
+      "choices": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "answer": "C",
+      "explanation": "Neither is singular in this formal construction.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "Which modal expresses possibility?",
+      "choices": [
+        "must",
+        "can",
+        "might",
+        "should"
+      ],
+      "answer": "C",
+      "explanation": "Might expresses possibility.",
+      "difficulty": "Medium"
+    },
+    {
+      "question": "'The wind whispered through the trees' uses:",
+      "choices": [
+        "Simile",
+        "Personification",
+        "Hyperbole",
+        "Alliteration"
+      ],
+      "answer": "B",
+      "explanation": "The wind is given a human action.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "A thesis statement is:",
+      "choices": [
+        "A page-number list",
+        "The central claim of an essay",
+        "The final punctuation",
+        "A quotation only"
+      ],
+      "answer": "B",
+      "explanation": "A thesis states the main argument developed in an essay.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Choose parallel structure.",
+      "choices": [
+        "She likes reading, to swim, cycling.",
+        "She likes reading, swimming, and cycling.",
+        "She likes to read, swimming, cycle.",
+        "She likes read, swim, cycling."
+      ],
+      "answer": "B",
+      "explanation": "The listed activities use the same grammatical form.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "A text that presents facts without emotional language has what tone?",
+      "choices": [
+        "Objective",
+        "Sarcastic",
+        "Hostile",
+        "Celebratory"
+      ],
+      "answer": "A",
+      "explanation": "An objective tone avoids obvious personal bias or emotion.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "The task was difficult; ___, the team completed it.",
+      "choices": [
+        "Therefore",
+        "Moreover",
+        "Nevertheless",
+        "For example"
+      ],
+      "answer": "C",
+      "explanation": "Nevertheless signals contrast.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Which contains a non-defining relative clause?",
+      "choices": [
+        "Students who revise improve.",
+        "The car that broke down is mine.",
+        "My aunt, who teaches biology, lives nearby.",
+        "People who exercise may feel energetic."
+      ],
+      "answer": "C",
+      "explanation": "The clause adds extra information and is set off by commas.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Which sentence uses a semicolon correctly?",
+      "choices": [
+        "I studied; because I had a test.",
+        "I studied; I had a test the next day.",
+        "I; studied for the test.",
+        "I studied; and, passed."
+      ],
+      "answer": "B",
+      "explanation": "A semicolon can join two closely related independent clauses.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "An inference is:",
+      "choices": [
+        "A copied fact",
+        "A conclusion drawn from clues",
+        "A title",
+        "A word list"
+      ],
+      "answer": "B",
+      "explanation": "Readers infer by combining clues with reasoning.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Choose the formal subjunctive: 'I suggest that he ___.'",
+      "choices": [
+        "studies",
+        "study",
+        "studied",
+        "studying"
+      ],
+      "answer": "B",
+      "explanation": "The mandative subjunctive uses the base verb after suggest that.",
+      "difficulty": "Hard"
+    },
+    {
+      "question": "Main purpose of a topic sentence?",
+      "choices": [
+        "Introduce the paragraph's main idea",
+        "Give page numbers",
+        "Repeat every detail",
+        "End the whole essay"
+      ],
+      "answer": "A",
+      "explanation": "A topic sentence signals the paragraph's central point.",
+      "difficulty": "Easy"
+    }
+  ]
+}
