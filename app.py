@@ -9,7 +9,7 @@ import urllib.error
 import time
 import hmac
 
-from datetime import datetime
+from datetime import datetime, timezone
 from PyPDF2 import PdfReader
 from docx import Document
 from pptx import Presentation
