@@ -266,7 +266,12 @@ def start_telegram():
             time.sleep(5)
 
 
-if __name__=="__main__":
-    init_db()
-    if BOT_TOKEN: threading.Thread(target=start_telegram,daemon=True).start()
-    app.run(host="0.0.0.0",port=PORT)
+# Initialize database for Render and local hosting
+init_db()
+
+# Start Telegram bot
+if BOT_TOKEN:
+    threading.Thread(target=start_telegram, daemon=True).start()
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=PORT)
