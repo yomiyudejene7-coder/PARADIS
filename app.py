@@ -1,9 +1,18 @@
-import os, sqlite3, threading, json
+import os
+import io
+import sqlite3
+import threading
+import json
 import urllib.request
 import urllib.parse
 import urllib.error
 import time
-from datetime import datetime, timezone
+import hmac
+
+from datetime import datetime
+from PyPDF2 import PdfReader
+from docx import Document
+from pptx import Presentation
 from pathlib import Path
 from flask import Flask, request, jsonify, render_template, send_from_directory, session, redirect, url_for
 from werkzeug.utils import secure_filename
