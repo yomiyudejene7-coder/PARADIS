@@ -5,7 +5,7 @@ import urllib.error
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from flask import Flask, request, jsonify, render_template, send_from_directory
+from flask import Flask, request, jsonify, render_template, send_from_directory, session, redirect, url_for
 from werkzeug.utils import secure_filename
 
 BASE = Path(__file__).resolve().parent
@@ -18,8 +18,8 @@ PORT = int(os.getenv("PORT", "5000"))
 SUBJECTS = ["Biology", "Chemistry", "Physics", "Mathematics", "English"]
 ALLOWED_EXT = {"pdf", "png", "jpg", "jpeg", "webp", "txt", "doc", "docx", "ppt", "pptx"}
 app = Flask(__name__)
+app.secret_key = os.getenv("SECRET_KEY")
 app.config["MAX_CONTENT_LENGTH"] = 25 * 1024 * 1024
-
 def db():
     conn = sqlite3.connect(DB_PATH)
     conn.row_factory = sqlite3.Row
@@ -71,6 +71,80 @@ def add_material(title, subject, body="", file_name="", original_name="", source
           file_name,original_name,source,datetime.now(timezone.utc).isoformat()))
         return cur.lastrowid
 
+import hmac
+from flask import render_template_string
+
+@app.before_request
+def require_login():
+    allowed = ("login", "static", "health")
+
+    if request.endpoint in allowed:
+        return
+
+    if not session.get("logged_in"):
+        return redirect(url_for("login"))
+
+@app.route("/login", methods=["GET", "POST"])
+def login():
+    password = os.getenv("PARADIS_PASSWORD", "")
+
+    if not password:
+        return "Login password is not configured.", 500
+
+    error = ""
+
+    if request.method == "POST":
+        entered = request.form.get("password", "")
+
+        if hmac.compare_digest(entered, password):
+            session["logged_in"] = True
+            return redirect(url_for("home"))
+
+        error = "Incorrect password. Try again."
+
+    return render_template_string("""
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>PARADIS Login</title>
+      <style>
+        body {
+          background:#0b1220;color:white;font-family:Arial;
+          display:flex;justify-content:center;align-items:center;
+          min-height:100vh;margin:0;
+        }
+        .box {
+          background:#14233d;padding:30px;border-radius:16px;
+          width:85%;max-width:350px;text-align:center;
+        }
+        input,button {
+          box-sizing:border-box;width:100%;padding:13px;
+          margin-top:12px;border-radius:8px;
+        }
+        button {background:#70a7ff;border:0;font-weight:bold;}
+        .error {color:#ff7777;}
+      </style>
+    </head>
+    <body>
+      <div class="box">
+        <h1>✦ PARADIS</h1>
+        <p>Enter your password to continue.</p>
+        <form method="POST">
+          <input type="password" name="password"
+                 placeholder="Your password" required>
+          <button type="submit">Login</button>
+        </form>
+        <p class="error">{{ error }}</p>
+      </div>
+    </body>
+    </html>
+    """, error=error)
+
+@app.get("/logout")
+def logout():
+    session.clear()
+    return redirect(url_for("login"))
 @app.get("/")
 def home(): return render_template("index.html",subjects=SUBJECTS)
 
